@@ -336,6 +336,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/gauriagwl864/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/gauriagwl864/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/gauriagwl864/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/gauriagwl864/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/gauriagwl864/Leetcode/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
@@ -350,6 +351,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/gauriagwl864/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/gauriagwl864/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/gauriagwl864/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/gauriagwl864/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/gauriagwl864/Leetcode/tree/master/0938-range-sum-of-bst) |
 ## Queue
 |  |
@@ -364,6 +366,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/gauriagwl864/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/gauriagwl864/Leetcode/tree/master/0938-range-sum-of-bst) |
 ## Combinatorics
 |  |
