@@ -10,6 +10,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/gauriagwl864/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/gauriagwl864/Leetcode/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/gauriagwl864/Leetcode/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/gauriagwl864/Leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/gauriagwl864/Leetcode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/gauriagwl864/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/gauriagwl864/Leetcode/tree/master/0064-minimum-path-sum) |
@@ -178,6 +179,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/gauriagwl864/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/gauriagwl864/Leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/gauriagwl864/Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/gauriagwl864/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/gauriagwl864/Leetcode/tree/master/0064-minimum-path-sum) |
@@ -306,6 +308,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/gauriagwl864/Leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/gauriagwl864/Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/gauriagwl864/Leetcode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/gauriagwl864/Leetcode/tree/master/0191-number-of-1-bits) |
 ## Heap (Priority Queue)
